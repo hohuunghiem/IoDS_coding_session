@@ -1,0 +1,8 @@
+.gradio/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+hf_space/
+*.json
+*.joblib
+working_table.csv
