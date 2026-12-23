@@ -1,0 +1,201 @@
+﻿title,publication_year,cited_by_count,referenced_works_count,countries_distinct_count,institutions_distinct_count,work_type,is_oa,oa_status,num_authors,source_id,paper_age,title_len,log_citations
+Machine Learning,2021,1814,2,1,1,book,False,closed,1,https://openalex.org/W4232533539,5,16,7.503840746698951
+Machine Learning,2021,590,43,1,1,book,True,bronze,1,https://openalex.org/W3208674021,5,16,6.3818160174060985
+Machine learning and deep learning,2021,4598,55,1,3,article,True,hybrid,3,https://openalex.org/W3153990350,5,34,8.433594167539924
+Machine learning for alloys,2021,801,313,1,3,review,False,closed,4,https://openalex.org/W3183767639,5,27,6.687108607866515
+Causality for Machine Learning,2022,740,128,1,2,book-chapter,True,green,1,https://openalex.org/W2990408532,4,30,6.608000625296087
+A guide to machine learning for biologists,2021,2461,149,1,1,review,True,bronze,4,https://openalex.org/W3200707343,5,42,7.808729306744399
+Econometrics and Machine Learning,2019,1110,177,1,4,article,True,diamond,3,https://openalex.org/W2936610054,7,33,7.01301578963963
+An Introduction to Machine Learning,2020,731,72,1,1,review,True,hybrid,9,https://openalex.org/W3010521003,6,35,6.595780513961311
+Machine learning for microbiologists,2023,340,131,2,3,review,True,green,5,https://openalex.org/W4388698868,3,36,5.831882477283517
+Machine learning and the physical sciences,2019,3337,418,1,1,article,True,green,8,https://openalex.org/W2923537029,7,42,8.11312710422178
+Machine learning in materials science,2019,1262,143,1,8,article,True,gold,8,https://openalex.org/W2972418846,7,37,7.141245122350491
+Machine Learning,2018,198,19,1,1,book-chapter,False,closed,2,https://openalex.org/W4230350460,8,16,5.293304824724492
+Machine learning in catalysis,2018,538,27,1,1,article,False,closed,1,https://openalex.org/W2797402103,8,29,6.289715570908998
+Machine Learning for Sociology,2019,403,128,1,1,review,True,bronze,2,https://openalex.org/W2946322287,7,30,6.0014148779611505
+Hands-On Machine Learning with R,2019,799,0,1,1,book,False,closed,2,https://openalex.org/W2971797472,7,32,6.684611727667927
+Machine Learning,2020,150,279,1,1,book-chapter,False,closed,1,https://openalex.org/W4211176081,6,16,5.017279836814924
+An Introduction to Machine Learning,2019,363,0,2,0,book,False,closed,3,https://openalex.org/W2943924990,7,35,5.8971538676367405
+Machine Learning for Fluid Mechanics,2019,4059,162,4,6,review,True,green,3,https://openalex.org/W2973119841,7,36,8.308938252595778
+Machine learning for combustion,2021,273,229,2,2,article,True,gold,4,https://openalex.org/W3216449647,5,31,5.6131281063880705
+Machine learning for molecular and materials science,2018,6222,96,3,7,review,True,green,5,https://openalex.org/W2884430236,8,52,8.736007384569218
+Automatic Differentiationin Machine Learning: a Survey,2018,1726,83,0,0,article,True,green,4,https://openalex.org/W2905427931,8,54,7.454141078146678
+Machine learning for precision medicine,2020,553,48,1,2,review,True,green,2,https://openalex.org/W3094108931,6,39,6.317164686747284
+Introduction to Machine Learning,2019,218,0,0,0,book-chapter,False,closed,0,https://openalex.org/W2751318774,7,32,5.389071729816501
+"Machine Learning in Python: Main Developments and Technology Trends in Data Science, Machine Learning, and Artificial Intelligence",2020,1255,203,1,3,article,True,gold,3,https://openalex.org/W3006150655,6,130,7.135687347028144
+Attractor reconstruction by machine learning,2018,478,26,1,2,article,True,green,3,https://openalex.org/W2808720320,8,44,6.171700597410915
+Machine Learning for Neural Decoding,2020,435,71,1,5,article,True,gold,6,https://openalex.org/W2742869703,6,36,6.077642243349034
+Foundations of Machine Learning,2018,3171,258,1,2,book,True,hybrid,3,https://openalex.org/W1944672,8,31,8.06211758275474
+Machine learning in chemoinformatics and drug discovery,2018,1173,99,1,1,review,True,hybrid,4,https://openalex.org/W2801991413,8,55,7.068172000388042
+Machine learning applications in epilepsy,2019,411,99,1,1,review,True,green,2,https://openalex.org/W2971893337,7,41,6.021023349349527
+Supervised Machine Learning: A Brief Primer,2020,1166,70,1,1,review,True,green,3,https://openalex.org/W3025161810,6,43,7.062191632286556
+Machine Learning in Antenna Design: An Overview on Machine Learning Concept and Algorithms,2019,182,37,1,1,conference-paper,False,closed,2,https://openalex.org/W3083863102,7,90,5.209486152841421
+"Introduction to Machine Learning, Neural Networks, and Deep Learning.",2020,1738,28,1,3,review,True,green,5,https://openalex.org/W3009207988,6,69,7.461065514354283
+How Machine Learning Will Transform Biomedicine,2020,656,78,1,1,review,True,bronze,4,https://openalex.org/W3014413945,6,47,6.487684018484611
+Advancing Biosensors with Machine Learning,2020,852,181,1,2,review,False,closed,5,https://openalex.org/W3100709371,6,42,6.748759547491679
+Machine learning for active matter,2020,353,108,2,2,review,False,closed,4,https://openalex.org/W3006249533,6,34,5.869296913133774
+A Review on Fairness in Machine Learning,2022,1121,157,1,1,article,False,closed,2,https://openalex.org/W4210736086,4,40,7.022868086082641
+What is Machine Learning? A Primer for the Epidemiologist,2019,805,138,1,1,article,False,closed,4,https://openalex.org/W2973032093,7,57,6.692083742506628
+Machine Learning in Earthquake Seismology,2022,365,148,1,2,review,True,hybrid,2,https://openalex.org/W4309502656,4,41,5.902633333401366
+Perspectives in machine learning for wildlife conservation,2022,1112,154,6,15,review,True,gold,18,https://openalex.org/W4210883322,4,58,7.014814351275545
+A survey on machine learning for data fusion,2019,824,76,3,3,article,True,green,4,https://openalex.org/W2995201943,7,44,6.715383386334681
+Financial Machine Learning,2023,194,242,1,3,article,True,diamond,2,https://openalex.org/W4388492808,3,26,5.272999558563747
+Machine learning in the electrocardiogram,2019,179,17,2,2,article,False,closed,4,https://openalex.org/W2968959539,7,41,5.19295685089021
+Machine learning techniques,2020,165,27,1,1,book-chapter,False,closed,1,https://openalex.org/W3035800748,6,27,5.111987788356544
+Machine Learning in Compiler Optimization,2018,277,198,1,2,article,True,green,2,https://openalex.org/W2962724414,8,41,5.627621113690637
+Machine learning for quantum matter,2020,324,267,1,3,article,True,gold,1,https://openalex.org/W3013685828,6,35,5.783825182329737
+Artificial intelligence and machine learning,2022,351,89,1,2,article,True,hybrid,4,https://openalex.org/W4308751002,4,44,5.863631175598097
+Machine learning and applications in microbiology,2021,258,104,2,4,review,True,hybrid,6,https://openalex.org/W3138777723,5,49,5.556828061699537
+Machine Learning in Medicine,2019,7192,83,1,2,review,False,closed,3,https://openalex.org/W2934399013,7,28,8.880863609867356
+Machine learning and medical education,2018,396,15,1,1,article,True,gold,2,https://openalex.org/W2889976627,8,38,5.983936280687191
+Mathematics for Machine Learning,2020,1065,207,2,4,book,False,closed,3,https://openalex.org/W2974922583,6,32,6.97166860472579
+Machine learning for composite materials,2019,366,80,1,1,article,True,bronze,2,https://openalex.org/W2922787593,7,40,5.905361848054571
+Machine Learning in Enzyme Engineering,2019,465,96,1,3,article,True,hybrid,3,https://openalex.org/W2995106228,7,38,6.144185634125646
+Machine Learning from Theory to Algorithms: An Overview,2018,1218,10,3,3,conference-paper,True,diamond,3,https://openalex.org/W2902672843,8,55,7.105786129481271
+Machine learning and applications in ultrafast photonics,2020,514,101,4,6,review,True,green,7,https://openalex.org/W3106714810,6,56,6.244166900663736
+Machine Learning for Stock Selection,2019,241,19,1,0,article,False,closed,2,https://openalex.org/W2923002376,7,36,5.488937726156687
+Machine Learning with TensorFlow,2018,135,0,0,0,book,False,closed,1,https://openalex.org/W2979801952,8,32,4.912654885736052
+Machine Learning in Healthcare,2021,840,93,1,1,article,True,green,2,https://openalex.org/W3182064909,5,30,6.734591659972948
+Next-Generation Machine Learning for Biological Networks,2018,1126,93,1,5,review,True,bronze,5,https://openalex.org/W2805310212,8,56,7.027314514039777
+Machine learning in polymer informatics,2021,224,70,1,2,article,True,gold,11,https://openalex.org/W3125983160,5,39,5.41610040220442
+Empirical Asset Pricing via Machine Learning,2020,4090,106,1,2,article,True,hybrid,3,https://openalex.org/W4205539948,6,44,8.316544717929398
+Machine learning and complex biological data,2019,422,10,2,2,editorial,True,gold,2,https://openalex.org/W2945103729,7,44,6.0473721790462776
+Machine Learning in Economics and Finance,2021,266,22,1,1,editorial,True,green,2,https://openalex.org/W3126443786,5,41,5.58724865840025
+Machine Learning and Artificial Intelligence,2019,320,19,1,1,book,False,closed,1,https://openalex.org/W4229498285,7,44,5.771441123130016
+A review of machine learning in building load prediction,2021,815,213,1,5,article,True,bronze,7,https://openalex.org/W3122220845,5,56,6.704414354964107
+Machine Learning and Deep Learning,2019,118,8,1,1,article,True,diamond,2,https://openalex.org/W4235275829,7,34,4.77912349311153
+Quantum Chemistry in the Age of Machine Learning,2020,486,243,1,1,article,True,green,1,https://openalex.org/W3010488723,6,48,6.18826412308259
+Machine Learning in Agriculture: A Review,2018,5619,108,3,4,review,True,gold,5,https://openalex.org/W2885770726,8,41,8.634086942887738
+Machine Learning Methods for Histopathological Image Analysis,2018,1203,97,1,1,review,True,gold,2,https://openalex.org/W2751723768,8,61,7.093404625868766
+A review of machine learning in obesity,2018,262,73,1,3,review,True,green,12,https://openalex.org/W2789722850,8,39,5.572154032177765
+"Attention in Psychology, Neuroscience, and Machine Learning",2020,463,169,1,3,review,True,gold,1,https://openalex.org/W3016489761,6,59,6.139884552226255
+Machine Learning Algorithms - A Review,2020,4138,3,0,0,article,True,diamond,1,https://openalex.org/W4400134761,6,38,8.328209491748732
+Machine Learning Approaches for Clinical Psychology and Psychiatry,2018,1219,154,1,1,review,False,closed,3,https://openalex.org/W2787427645,8,66,7.106606137727303
+Applications of machine learning in spectroscopy,2020,214,106,1,1,article,True,green,4,https://openalex.org/W3118836895,6,48,5.3706380281276624
+Machine learning in the Chinese stock market,2021,682,39,2,3,article,True,hybrid,3,https://openalex.org/W3196503391,5,44,6.52649485957079
+Machine learning in acoustics: Theory and applications,2019,735,292,2,5,article,True,green,7,https://openalex.org/W2989691494,7,54,6.601230118728877
+Diversity in Machine Learning,2019,366,160,1,1,article,True,gold,3,https://openalex.org/W2811120218,7,29,5.905361848054571
+Machine learning and deep learning—A review for ecologists,2023,714,224,1,1,article,True,gold,2,https://openalex.org/W4320733708,3,58,6.5722825426940075
+A Survey on Distributed Machine Learning,2020,1284,144,2,3,article,True,bronze,6,https://openalex.org/W2996075766,6,40,7.158513997329321
+Machine Learning and AI for Risk Management,2018,384,27,1,1,book-chapter,True,hybrid,2,https://openalex.org/W2903797318,8,43,5.953243334287785
+Machine learning for metabolic engineering: A review,2020,392,244,2,7,review,True,hybrid,15,https://openalex.org/W3105098767,6,52,5.973809611869261
+Machine learning for a sustainable energy future,2022,668,183,3,7,review,True,green,9,https://openalex.org/W4306698380,4,48,6.505784060128229
+Enhancing computational fluid dynamics with machine learning,2022,936,150,2,3,review,True,green,2,https://openalex.org/W4286909924,4,60,6.842683282238422
+Colloquium: Machine learning in nuclear physics,2022,337,415,1,1,article,True,green,18,https://openalex.org/W4295101746,4,47,5.823045895483019
+Machine Learning: A Review of Learning Types,2020,154,18,0,0,preprint,True,green,1,https://openalex.org/W3041601928,6,44,5.043425116919247
+Opportunities and Challenges for Machine Learning in Materials Science,2020,661,247,1,1,review,True,green,2,https://openalex.org/W3022530152,6,70,6.495265555937008
+Lifelong Machine Learning,2018,438,93,1,2,book,False,closed,2,https://openalex.org/W2565989828,8,25,6.0844994130751715
+Machine Learning for Health Services Researchers,2019,329,31,3,2,review,True,bronze,3,https://openalex.org/W2955053048,7,48,5.799092654460526
+Machine Learning in Additive Manufacturing: A Review,2020,551,56,2,5,article,True,green,7,https://openalex.org/W3016989108,6,52,6.313548046277095
+Survey of machine learning techniques for malware analysis,2018,852,91,2,2,review,True,green,3,https://openalex.org/W2900633536,8,58,6.748759547491679
+Machine-learning reprogrammable metasurface imager,2019,650,34,3,10,article,True,gold,8,https://openalex.org/W2919338369,7,50,6.478509642208569
+A Machine Learning-Oriented Survey on Tiny Machine Learning,2024,289,163,1,1,article,True,gold,5,https://openalex.org/W4391759599,2,59,5.66988092298052
+Machine Learning for Engineers,2022,116,0,1,1,book,False,closed,1,https://openalex.org/W4317927903,4,30,4.762173934797756
+Machine learning in crime prediction,2023,180,85,2,2,article,True,hybrid,3,https://openalex.org/W4319039935,3,36,5.198497031265826
+An Introduction to Machine Learning,2021,124,6,1,1,book,False,closed,1,https://openalex.org/W4241072669,5,35,4.8283137373023015
+Machine learning for nanoplasmonics,2023,178,123,2,4,review,True,green,3,https://openalex.org/W4318071560,3,35,5.187385805840755
+Machine Learning for Cultural Heritage: A Survey,2020,557,57,1,2,article,True,hybrid,6,https://openalex.org/W3005743304,6,48,6.324358962381311
+Machine learning for chemical discovery,2020,215,25,1,1,article,True,gold,1,https://openalex.org/W3049675384,6,39,5.375278407684165
+Machine learning in cardiovascular medicine: are we there yet?,2018,714,47,1,6,review,False,closed,5,https://openalex.org/W2784094750,8,62,6.5722825426940075
+Machine Learning‐Driven Biomaterials Evolution,2021,353,298,1,2,review,False,closed,11,https://openalex.org/W3204392606,5,46,5.869296913133774
+Machine learning for ecosystem services,2018,222,67,5,10,article,True,hybrid,13,https://openalex.org/W2802953454,8,39,5.407171771460119
+Machine Learning for Electrocatalyst and Photocatalyst Design and Discovery,2022,641,385,2,4,review,False,closed,5,https://openalex.org/W4286489048,4,75,6.464588303689961
+Machine Learning for Computational Heterogeneous Catalysis,2019,408,165,1,2,article,False,closed,8,https://openalex.org/W2945964866,7,58,6.013715156042802
+Machine Learning for Social Science: An Agnostic Approach,2021,470,99,1,4,review,True,hybrid,3,https://openalex.org/W3134427152,5,57,6.154858094016418
+Applied Machine Learning,2019,100,4,1,1,book,False,closed,1,https://openalex.org/W2957480063,7,24,4.61512051684126
+Application of Machine Learning in Microbiology,2019,238,132,1,3,review,True,gold,5,https://openalex.org/W2938373257,7,47,5.476463551931511
+Techniques for interpretable machine learning,2019,1667,40,1,1,article,True,green,3,https://openalex.org/W2996061341,7,45,7.419380582918692
+Machine learning in breast MRI,2019,161,125,1,3,review,True,green,4,https://openalex.org/W2954836639,7,30,5.087596335232384
+Machine-learning-guided directed evolution for protein engineering,2019,1371,98,1,1,review,True,green,3,https://openalex.org/W2938803199,7,66,7.22402480828583
+Statistics versus machine learning,2018,1868,9,4,5,other,True,green,3,https://openalex.org/W2792919287,8,34,7.533158807455563
+Physics-informed machine learning,2021,14505,189,1,4,review,True,green,6,https://openalex.org/W3163993681,5,33,9.582317635923358
+Machine Learning Definition and Basics,2019,173,0,2,0,book-chapter,False,closed,3,https://openalex.org/W2944482879,7,38,5.159055299214529
+Machine Learning in Nutrition Research,2022,257,165,1,2,article,True,gold,6,https://openalex.org/W4297207068,4,38,5.552959584921617
+Machine Learning in Healthcare Communication,2021,216,94,1,4,reference-entry,True,gold,2,https://openalex.org/W3131571875,5,44,5.37989735354046
+Nanoparticle synthesis assisted by machine learning,2021,639,174,1,3,review,False,closed,6,https://openalex.org/W3180477523,5,51,6.461468176353717
+Machine Learning and Deep Learning Methods for Intrusion Detection Systems: A Survey,2019,1588,88,1,2,article,True,gold,2,https://openalex.org/W2980576170,7,84,7.370860166536716
+Machine Learning for Electronically Excited States of Molecules,2020,515,682,1,1,review,True,hybrid,2,https://openalex.org/W3041502010,6,63,6.246106765481563
+Machine learning for advanced energy materials,2021,240,216,1,1,review,True,gold,4,https://openalex.org/W3122333722,5,46,5.484796933490655
+Semantic similarity and machine learning with ontologies,2020,236,138,1,1,review,True,hybrid,4,https://openalex.org/W3092613928,6,56,5.4680601411351315
+Using machine learning to detect misstatements,2020,427,43,1,3,article,True,green,4,https://openalex.org/W2998186396,6,46,6.059123195581797
+Machine learning in aerodynamic shape optimization,2022,512,518,2,2,review,True,hybrid,3,https://openalex.org/W4294042945,4,50,6.240275845170769
+Machine Learning in Orthopedics: A Literature Review,2018,288,113,1,2,article,True,gold,3,https://openalex.org/W2808184318,8,52,5.666426688112432
+Machine Learning and Deep Learning Approaches for CyberSecurity: A Review,2022,345,45,2,3,article,True,gold,6,https://openalex.org/W4211016117,4,73,5.846438775057724
+Implementing machine learning in medicine,2021,177,38,2,10,article,True,gold,9,https://openalex.org/W3197078525,5,41,5.181783550292085
+Automated Machine Learning: The New Wave of Machine Learning,2020,155,37,2,3,conference-paper,False,closed,7,https://openalex.org/W3019290593,6,60,5.049856007249537
+A review of the application of machine learning in water quality evaluation,2022,1017,111,1,2,review,True,gold,8,https://openalex.org/W4284958113,4,75,6.925595197110468
+Machine learning for biochemical engineering: A review,2021,227,177,1,3,article,True,hybrid,7,https://openalex.org/W3162278734,5,54,5.429345628954441
+Artificial Intelligence and Machine Learning in Anesthesiology,2019,259,87,1,2,review,True,bronze,1,https://openalex.org/W2938738219,7,62,5.560681631015528
+Designing nanotheranostics with machine learning,2024,269,146,3,10,review,False,closed,5,https://openalex.org/W4403104495,2,48,5.598421958998375
+Machine Learning for Text,2018,422,9,1,1,book,False,closed,1,https://openalex.org/W2790404387,8,25,6.0473721790462776
+Fairness in Machine Learning: A Survey,2024,1356,323,3,3,article,True,hybrid,2,https://openalex.org/W3092541244,2,38,7.213031659834869
+Machine Learning into Metaheuristics: A Survey and Taxonomy,2021,294,264,1,2,article,True,green,1,https://openalex.org/W3178594337,5,59,5.68697535633982
+Predictably Unequal? The Effects of Machine Learning on Credit Markets,2021,1297,65,4,9,article,True,green,4,https://openalex.org/W3209809080,5,70,7.168579897264035
+eD octor: machine learning and the future of medicine,2018,1104,92,4,11,review,True,bronze,6,https://openalex.org/W2886522935,8,53,7.007600613951853
+Machine learning and soil sciences: a review aided by machine learning tools,2020,655,141,1,1,article,True,gold,3,https://openalex.org/W2972050955,6,76,6.486160788944089
+Machine Learning-Guided Protein Engineering,2023,254,352,1,5,review,True,hybrid,10,https://openalex.org/W4387601539,3,43,5.541263545158426
+Applications of machine learning in drug discovery and development,2019,4580,113,3,9,review,True,green,11,https://openalex.org/W2937307539,7,66,8.429672593886743
+Machine Learning in Chemical Engineering: A Perspective,2021,392,110,2,8,article,True,hybrid,7,https://openalex.org/W3210002453,5,55,5.973809611869261
+"Artificial Intelligence, Machine Learning, and Deep Learning",2020,213,0,0,0,book,False,closed,1,https://openalex.org/W3009054233,6,60,5.365976015021851
+Machine Learning for Financial Risk Management: A Survey,2020,383,215,1,1,article,True,gold,4,https://openalex.org/W3097734923,6,56,5.950642552587727
+Stealing Hyperparameters in Machine Learning,2018,658,52,1,1,conference-paper,True,bronze,2,https://openalex.org/W2963844355,8,44,6.490723534502507
+Machine learning for renewable energy materials,2019,342,164,1,1,article,False,closed,4,https://openalex.org/W2943162653,7,47,5.83773044716594
+Blockchain meets machine learning: a survey,2024,218,35,1,1,article,True,gold,2,https://openalex.org/W4390637043,2,43,5.389071729816501
+A review of machine learning for the optimization of production processes,2019,489,126,1,2,article,False,closed,6,https://openalex.org/W2950694741,7,73,6.194405391104672
+COVID-19 Outbreak Prediction with Machine Learning,2020,418,101,7,11,article,True,gold,8,https://openalex.org/W3016540417,6,50,6.037870919922137
+Machine learning in haematological malignancies,2020,136,74,1,3,review,False,closed,3,https://openalex.org/W3037082682,6,47,4.919980925828125
+Representations of Materials for Machine Learning,2023,191,171,1,1,review,True,hybrid,7,https://openalex.org/W4366249648,3,49,5.2574953720277815
+A Brief Introduction to Machine Learning for Engineers,2018,209,133,1,1,book,True,green,1,https://openalex.org/W2755160892,8,54,5.3471075307174685
+Enhanced Sampling with Machine Learning,2024,198,151,1,1,review,True,hybrid,5,https://openalex.org/W4392843672,2,39,5.293304824724492
+Machine learning for protein folding and dynamics,2019,209,70,3,6,review,True,bronze,3,https://openalex.org/W2989745558,7,49,5.3471075307174685
+Introduction to Machine Learning,2019,86,37,1,1,book-chapter,False,closed,2,https://openalex.org/W3145506661,7,32,4.465908118654584
+Machine Learning and Computational Mathematics,2020,120,40,2,2,article,True,green,1,https://openalex.org/W3089372361,6,46,4.795790545596741
+Machine Learning for Clinical Outcome Prediction,2020,305,126,2,2,review,True,hybrid,3,https://openalex.org/W3040868855,6,48,5.723585101952381
+Machine learning and data analytics for the IoT,2020,376,101,2,4,article,True,green,4,https://openalex.org/W3025850044,6,47,5.932245187448011
+Explainable machine learning in deployment,2020,1011,68,3,6,conference-paper,True,hybrid,10,https://openalex.org/W2973193541,6,42,6.919683849847411
+Machine learning technology in biodiesel research: A review,2021,491,706,4,9,review,True,green,8,https://openalex.org/W3136033096,5,59,6.198478716492308
+Crime Analysis Through Machine Learning,2018,237,26,1,1,conference-paper,False,closed,4,https://openalex.org/W2910524267,8,39,5.472270673671475
+Machine Learning in Psychometrics and Psychological Research,2020,258,45,1,2,article,True,gold,5,https://openalex.org/W2999930990,6,60,5.556828061699537
+Machine Learning in Banking Risk Management: A Literature Review,2019,783,54,1,1,article,True,gold,3,https://openalex.org/W2918821272,7,64,6.664409020350408
+"Machine learning and artificial intelligence in CNC machine tools, A review",2023,326,140,2,4,review,True,hybrid,3,https://openalex.org/W4316135871,3,75,5.7899601708972535
+Machine learning in plant science and plant breeding,2020,377,97,1,1,review,True,gold,4,https://openalex.org/W3111732785,6,52,5.934894195619588
+Review of machine learning methods in soft robotics,2021,332,141,1,3,review,True,gold,14,https://openalex.org/W3133349997,5,51,5.808142489980444
+Machine Learning for Brain Stroke: A Review,2020,351,65,1,3,review,True,bronze,3,https://openalex.org/W3046111136,6,43,5.863631175598097
+Machine learning for functional protein design,2024,401,196,2,3,review,True,green,5,https://openalex.org/W4391849830,2,46,5.996452088619021
+Reproducibility standards for machine learning in the life sciences,2021,383,15,3,9,article,True,bronze,6,https://openalex.org/W3197433610,5,67,5.950642552587727
+Machine learning-driven new material discovery,2020,341,118,1,3,review,True,gold,5,https://openalex.org/W3036776898,6,46,5.834810737062605
+A Review of Machine Learning for Near-Infrared Spectroscopy,2022,369,155,1,1,review,True,gold,5,https://openalex.org/W4311387115,4,59,5.91350300563827
+Human‐centered artificial intelligence and machine learning,2019,593,12,1,1,article,True,green,1,https://openalex.org/W2914287793,7,59,6.386879319362645
+Machine learning and LHC event generation,2023,225,132,9,35,article,True,diamond,51,https://openalex.org/W4225743392,3,41,5.420534999272286
+Machine learning in orthopaedic surgery,2021,114,89,1,3,review,True,diamond,3,https://openalex.org/W3200640471,5,39,4.74493212836325
+Machine learning for microfluidic design and control,2022,210,122,1,3,review,True,hybrid,4,https://openalex.org/W4288540357,4,52,5.351858133476067
+Machine Learning for Asset Managers,2020,215,128,1,1,book,False,closed,1,https://openalex.org/W3013506520,6,35,5.375278407684165
+Machine learning and deep learning applications in microbiome research,2022,430,96,1,2,review,True,gold,7,https://openalex.org/W4302426080,4,70,6.066108090103747
+Machine learning in rare disease,2023,166,91,1,3,review,True,green,6,https://openalex.org/W3198262548,3,32,5.117993812416755
+A review on machine learning,2023,69,12,0,0,article,True,hybrid,1,https://openalex.org/W4379159876,3,28,4.248495242049359
+Data Validation for Machine Learning,2019,613,23,0,0,article,False,closed,5,https://openalex.org/W2946595616,7,36,6.419994928147142
+Empirical Asset Pricing via Machine Learning,2018,318,89,5,8,report,True,green,3,https://openalex.org/W3121664121,8,44,5.765191102784844
+Quantum Machine Learning: A tutorial,2021,143,48,1,2,article,True,hybrid,2,https://openalex.org/W3183970667,5,36,4.969813299576001
+Machine-Learning-Based Disease Diagnosis: A Comprehensive Review,2022,933,136,2,2,review,True,gold,3,https://openalex.org/W4220862305,4,64,6.839476438228843
+Image Reconstruction is a New Frontier of Machine Learning,2018,596,0,2,4,article,False,closed,4,https://openalex.org/W2803224943,8,58,6.391917113392602
+Learning from Machine Learning in Accounting and Assurance,2020,177,31,2,3,editorial,False,closed,4,https://openalex.org/W3035797136,6,58,5.181783550292085
+Creativity and Machine Learning: A Survey,2024,120,262,2,2,article,True,hybrid,2,https://openalex.org/W3139948516,2,41,4.795790545596741
+Machine learning algorithms review,2023,418,7,1,1,article,True,hybrid,1,https://openalex.org/W4383560187,3,34,6.037870919922137
+Quasar: Easy Machine Learning for Biospectroscopy,2021,223,15,3,3,article,True,gold,4,https://openalex.org/W3197613652,5,49,5.4116460518550396
+Machine learning in agricultural and applied economics,2019,283,130,2,3,article,True,hybrid,3,https://openalex.org/W2969376125,7,54,5.648974238161206
+Machine learning for perovskite materials design and discovery,2021,648,137,1,1,review,True,gold,4,https://openalex.org/W3129039627,5,62,6.47543271670409
+Machine Learning for Brain Disorders,2023,142,0,1,4,book,True,hybrid,1,https://openalex.org/W4385195779,3,36,4.962844630259907
+Machine Learning Arrives in Archaeology,2021,176,48,1,0,article,True,bronze,1,https://openalex.org/W3165596650,5,39,5.176149732573829
+Current Applications and Future Impact of Machine Learning in Radiology,2018,943,87,1,3,review,True,green,10,https://openalex.org/W2810349670,8,71,6.8501261661455
+Machine learning in drying,2019,113,90,1,1,article,False,closed,2,https://openalex.org/W2984127675,7,26,4.736198448394496
+The Shapley Value in Machine Learning,2022,582,62,3,5,conference-paper,True,bronze,7,https://openalex.org/W4285606919,4,37,6.368187186350492
+Machine learning for sperm selection,2021,122,181,3,3,review,True,bronze,6,https://openalex.org/W3160238730,5,36,4.812184355372417
+Machine Learning in Network Anomaly Detection: A Survey,2021,303,107,1,2,article,True,gold,6,https://openalex.org/W3213692590,5,55,5.717027701406222
+Interpretable Machine Learning in Healthcare,2018,781,15,1,2,conference-paper,False,closed,3,https://openalex.org/W2888487581,8,44,6.661854740545311
+Challenges and opportunities in quantum machine learning,2022,1299,128,2,5,review,True,green,5,https://openalex.org/W4296126438,4,56,7.170119543449628
+Machine Learning Force Fields,2021,2263,319,4,7,review,True,hybrid,8,https://openalex.org/W3093149769,5,29,7.724888439323074
+Amnesiac Machine Learning,2021,490,22,1,1,conference-paper,True,diamond,3,https://openalex.org/W3094049233,5,25,6.19644412779452
+Machine Learning for Electronic Design Automation: A Survey,2021,530,181,2,2,article,True,green,16,https://openalex.org/W3169517138,5,59,6.274762021241939
+Machine learning in resting-state fMRI analysis,2019,291,172,1,2,review,True,bronze,5,https://openalex.org/W2908097004,7,47,5.676753802268282
+Machine learning accelerates the materials discovery,2022,192,452,1,3,review,False,closed,8,https://openalex.org/W4308602444,4,52,5.262690188904886
+Machine Learning: The Basics,2022,287,0,1,1,book,False,closed,1,https://openalex.org/W4206941915,4,28,5.662960480135946
